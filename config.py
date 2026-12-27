@@ -5,7 +5,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN","8911158533:AAHToVLJlmh5NT6ZVELxqwF1gzblSS3LpO
 OWNER_ID = int(os.getenv("OWNER_ID", "9290575752"))
 
 # MongoDB
-MONGO_URI = os.getenv("MONGO_URI","mongodb+srv://sahilkhokhar4520_db_user:wdbCPrF6OCmDmWP9@cluster0.5tclbp8.mongodb.net/?appName=Cluster0")
+MONGO_URI = os.getenv("MONGO_URI","mongodb+srv://chaatgpt4444_db_user:<siva2008>@cluster0.mwt2ree.mongodb.net/")
 DB_NAME = os.getenv("DB_NAME", "tgbroadcast")
 
 # Your Heroku app's public https URL, e.g. https://yourapp.herokuapp.com
